@@ -8,7 +8,7 @@
   "devDependencies": {
     "ink-docstrap": "^1.1.4",
     "jscs": "^2.11.0",
-    "jsdoc": "^4.0.0",
+    "jsdoc": "^4.0.5",
     "taffydb": "^2.7.3"
   }
 }
